@@ -1,5 +1,6 @@
 #border_color       = @($59, $99, $82)       
 #highlight          = @($141, $199, $176)
+#highlight_l1       = @($207, $198, $107)
 #outer_border_color = @($128, $191, $174)
 #fps_color          = @($120, $200, $255)
 
@@ -9,8 +10,9 @@
 #enter_bd_color     = @($199, $141, $166)
 #enter_hl_color     = @($230, $165, $191)
 
-:| Esc [$5,,#esc_bd_color] | P | L | C | D | W | U | O | Y | K | Tab [$5] | Back [$8] |-
-:| Caps [$8] | N | R | S | T | M | A | E | I | H | Enter [$10,,#enter_bd_color, #enter_hl_color]|-
+:| Esc [$5,#esc_bd_color] | P, 1| L, 2 | C, 3 | D, 4 | W, 5 
+    | U, 6 | O, 7| Y, 8 | K, 9 | Tab, 0 [$5] | Back [$8] |-
+:| Caps [$8] | N | R | S | T | M | A | E | I | H | Enter [$10,#enter_bd_color, #enter_hl_color]|-
 :| LShift [$11]| Z | J | F | G | B | V | X | Q | RShift [$11]|-
-:| LCtrl [$7] | Win [$5]| LAlt [$6]| Space [$17,,#space_bd_color,#space_hl_color] | RAlt [$6]| App [$6]| RCtrl [$7]|-
+:| LCtrl [$7] | Win [$5]| LAlt [$6]| Space [$17,#space_bd_color,#space_hl_color] | RAlt [$6]| App [$6]| RCtrl [$7]|-
 
