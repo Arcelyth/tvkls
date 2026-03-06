@@ -1,0 +1,16 @@
+#border_color       = @($59, $99, $82)       
+#highlight          = @($141, $199, $176)
+#outer_border_color = @($128, $191, $174)
+#fps_color          = @($120, $200, $255)
+
+#esc_bd_color       = @($149,$237,$185)
+#space_bd_color     = @($132, $217, $204)
+#space_hl_color     = @($145, $204, $200)
+#enter_bd_color     = @($199, $141, $166)
+#enter_hl_color     = @($230, $165, $191)
+
+:| Esc [$5,,#esc_bd_color] | P | L | C | D | W | U | O | Y | K | Tab [$5] | Back [$8] |-
+:| Caps [$8] | N | R | S | T | M | A | E | I | H | Enter [$10,,#enter_bd_color, #enter_hl_color]|-
+:| LShift [$11]| Z | J | F | G | B | V | X | Q | RShift [$11]|-
+:| LCtrl [$7] | Win [$5]| LAlt [$6]| Space [$17,,#space_bd_color,#space_hl_color] | RAlt [$6]| App [$6]| RCtrl [$7]|-
+
